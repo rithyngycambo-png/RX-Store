@@ -18,12 +18,6 @@ Before you begin, make sure you have the following tools installed:
 
 ---
 
-## 🧩 Project Setup Steps
-
-### 1️⃣ Clone or Download the Project
-```bash
-git clone https://github.com/yourusername/YourProjectName.git
-
-
+### 1️⃣ DEMO Document
 [Software Setup Simplified.pdf](https://github.com/user-attachments/files/22760489/Software.Setup.Simplified.pdf)
 
