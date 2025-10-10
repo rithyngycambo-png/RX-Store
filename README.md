@@ -57,9 +57,6 @@ It provides a complete solution for store owners to manage inventory, billing, a
 git clone https://github.com/rithyngycambo-png/rx-store.git    
 cd rx-store
 
-#### 2️⃣ DEMO Document
-[Software Setup Simplified.pdf](https://github.com/user-attachments/files/22760489/Software.Setup.Simplified.pdf)
-
 ---
 
 ## 👤 Author
@@ -70,4 +67,9 @@ cd rx-store
 📍 **Location:** Phnom Penh, Cambodia  
 💬 **Telegram:** [@N_Rithy](https://t.me/N_Rithy)  
 📞 **WhatsApp:** [Chat with me](https://wa.me/855093777248)
+
+---
+
+## 2️⃣ DEMO Document
+[Software Setup Simplified.pdf](https://github.com/user-attachments/files/22760489/Software.Setup.Simplified.pdf)
 
