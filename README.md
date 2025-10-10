@@ -71,5 +71,6 @@ cd rx-store
 ---
 
 ## 2️⃣ DEMO Document
-[Software Setup Simplified.pdf](https://github.com/user-attachments/files/22760489/Software.Setup.Simplified.pdf)
+[Store Management System - Book.pdf](https://github.com/user-attachments/files/22839627/Store.Management.System.-.Book.pdf)
+
 
